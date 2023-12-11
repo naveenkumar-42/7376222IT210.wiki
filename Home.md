@@ -1,15 +1,17 @@
 # Welcome to the 7376222IT210 wiki!
 
-**# Node.js Installation**
-step-1 --> Begin by installing Node.js. Navigate to [Node.js](https://nodejs.org/) and download the latest version for your operating system.
+# Node.js Installation
 
-![Screenshot 2023-12-10 115542](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/054607fa-0e44-41e5-8eb4-6d7abda6be24)
+step-1 --> Begin by installing Node.js. Navigate to [Node.js](https://nodejs.org/) and download the latest version for your operating system.
+![Screenshot 2023-12-11 090410](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/fcb9f41d-cb28-4592-b1bd-56aefc4075a9)
 
 step-2 -->Verify the installation by using the command prompt. Press Windows + R to open the command prompt and type the following commands:
 node -v
 npm -v
 
-##Setting up NodeServer  
+![Screenshot 2023-12-10 115542](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/054607fa-0e44-41e5-8eb4-6d7abda6be24)
+
+## Setting Up Node Server 
 
 step-3 -->Create a new folder and inside it, create a file named index.js. Write the code to create a Node.js server, specifying the required localhost port.
 
@@ -19,7 +21,10 @@ step-4 -->Run the code using "node index.js" in the terminal. Before that, navig
 step-5 -->Checking the output
 ![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/d192920b-2532-42e6-87b8-c0e073756475)
 
-**#Angular.js Installation**
+
+# Angular.js Installation
+
+
 step-1 --> Install Angular.js using the following commands:
 npm install -g @angular/cli
 ![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/83f8c78d-3385-4279-a09e-f3273cd4af37)
