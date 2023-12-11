@@ -98,7 +98,7 @@ step-1 -->Install Postman from [Postman](https://www.postman.com/downloads/).
 
 ![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/4faad352-b388-4147-bdc4-fb581dc06965)
 
-#Node.js Server set up
+# Node.js Server set up
 
 step-1 -->Create a folder named "nodejs-express-mongodb"
 
@@ -107,10 +107,80 @@ npm install express mongoose cors
 
 ![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/d5037470-919e-4876-8c74-aa734c93de2d)
 
-
-
-
 ![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/41b60dd2-898b-472c-8a17-4d8796f0ca4c)
+
+step-3 -->Create a "server.js" file for the Node.js server.
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/bb46b3d5-4ef6-4ce4-a488-63d84d004730)
+
+step-4 --> Run the server using the command:
+node server.js
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/9f747e30-032c-439f-890f-1c728f0b1021)
+
+step-5 -->Checking the output
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/7da4018d-031d-419e-99e8-fe476c40d367)
+
+step-6 -->Create additional folder "app". On that folder create an additional folder named as "config.js" and create the file named as "db.config.js" on the folder config.js and write the respective code.
+  
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/cbe46790-1ee5-462f-9c9c-dbb980e84781)
+
+step-7 -->Same as config Create an additional folder "controllers". On that folder create an additional file named as "tutorial.controller.js" and write the respective code.
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/ce178734-c8a0-4f3f-a37c-2003039a454e)
+
+step-8 --> Create an additional folder "models" in app. On that folder create an additional file named as "index.js" and also another file named as "tutorial.model.js" write the respective code.
+
+![Screenshot 2023-12-11 145714](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/cf2dd2e0-bc12-4203-87d2-74b7233bb928)
+
+step-9 -->Create an additional folder "routes". On that folder create an additional file named as "tutorial.routes.js" and write the respective code.
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/45d379b2-c119-42f8-be97-8181c9a8d178)
+
+step-10 -->After creating all files properly run the project by using the command :
+node server.js
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/1ca6dbf9-6a66-4636-a865-11b3d084ee06)
+
+step-11 -->checking the output 
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/fcfde2f6-a6d5-48b6-a1f0-b3de72cb4d1e)
+
+# Adding the data to MongoDb by using Postman software 
+
+step-1 --> On the postman paste the localhost url with port number (http://localhost:8080) and check whether it is in "GET" and click the send button 
+
+![Screenshot 2023-12-11 152703](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/c1547791-85ab-425a-b09d-dd8af2ed6055)
+
+step-2 --> Edit the url to (http://localhost:8080/api/tutorials) and check whether it is 
+in post to add the data . Then click the body make it as JSON formate and add the data in JSON formate and click the send button.
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/f3599939-0d9c-4341-a77b-3b481afc99cb)
+
+step-3 --> Checking whether the data is saved in the MongoDB Compass.
+
+![image](https://github.com/naveenkumar-42/7376222IT210/assets/135513766/15d8a00c-f656-4a78-aa93-526bd0b43c3a)
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
